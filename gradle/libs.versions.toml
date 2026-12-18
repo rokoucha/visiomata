@@ -1,7 +1,7 @@
 [versions]
 aboutLibraries = "15.3.0"
 androidGradlePlugin = "9.5.3"
-androidxActivity = "1.13.0"
+androidxActivity = "1.13.1"
 androidxComposeBom = "2026.09.00"
 androidxComposeMaterial3 = "1.5.0"
 androidxCore = "1.20.0"
